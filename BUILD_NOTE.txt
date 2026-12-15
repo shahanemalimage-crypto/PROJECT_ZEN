@@ -1,0 +1,1 @@
+This source project does not include a fabricated Gradle wrapper JAR. Open it in Android Studio or use an environment with Gradle installed. See README.md.
